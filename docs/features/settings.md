@@ -106,9 +106,15 @@ This is where you can disable the colored contact circles in the conversation vi
 
 Show the contact's profile picture (falling back to a colored circle) in the message list. Requires "Show colored circles in message list".
 
-### Accent bar for unread messages
+### Optional accent for unread messages
 
-This puts a left side bar marker based on your themes secondary color to each unread message for better visual grepping of what's read and unread if enabled. This feature is disabled by default. The only difference between read and unread is bold versus normal text by default (when disabled).
+When enabled, this puts an additional accent marker based on your themes secondary color to each unread message for better visual grepping of what's read and unread if enabled. This feature is disabled by default. By default (when disabled), the only difference between read and unread is bold versus normal text.
+
+There are currently 3 different accent markers that you can choose from:
+
+- Dot
+- Glow Dot
+- Bar
 
 ### Message Density
 
@@ -184,16 +190,30 @@ Configure how Aerion handles read receipt requests:
 
 This is the configuration for the spellcheck functionality. Currently, spellcheck only supports languages that use Latin alphabet. Spellcheck with the English language is turned on by default. You can turn this feature completely off by toggling it off. If you need spellcheck support for languages other than English, toggle the language you need on under the **Dictionary** sub-section. Here are the currently supported languages:
 
-- English
+- English (US)
+- English (UK)
 - Čeština
 - Deutsch
 - Français
 - Italiano
 - Norsk Bokmål
+- Nederlands
 
 #### Added words
 
 This is where you can view and edit the custom words that are added to your dictionary as legitimate words.
+
+### Default Reply-To
+
+This is where to set your default **reply-to** address for each account which will be used by every e-mail you send.
+
+### Default CC
+
+This is where to set your default **CC** address for each account which will be used by every e-mail you send.
+
+### Default BCC
+
+This is where to set your default **BCC** address for each account which will be used by every e-mail you send.
 
 ## Images Tab
 ---
