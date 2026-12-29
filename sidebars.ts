@@ -43,10 +43,12 @@ const sidebars: SidebarsConfig = {
       items: [
         'features/overview',
         'features/email-management',
+        'features/command-launcher',
         'features/composing',
         'features/contacts',
         'features/keyboard-shortcuts',
         'features/settings',
+        'features/custom-themes',
         {
           type: 'category',
           label: 'Extensions',

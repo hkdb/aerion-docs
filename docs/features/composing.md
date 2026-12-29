@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 # Composing Emails
@@ -74,7 +74,7 @@ The same remote image bar as the conversation viewer appears here to continuing 
 
 ### Spellcheck
 
-English spellcheck is enabled by default. For other supported languages, you have to turn on the dictionary of the language that you need support for in the **Compose** tab of the settings dialog.
+English spellcheck is enabled by default. For other supported languages, you have to turn on the dictionary of the language that you need support for in the **Composer** tab of the settings dialog.
 
 To get the context menu to get spelling suggestions or to add custom words to your dictionary, or to mark certain words to ignore for the e-mail you are currently composing, you can either right click words that are marked with a red squiggly line or press **F7** to toggle the same context menu for the closest word to the left that's marked with a red squiggly line.
 

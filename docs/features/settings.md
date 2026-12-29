@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
 ---
 
 # Settings
@@ -24,10 +24,14 @@ Choose the language you want the UI to use. Currently, Aerion supports:
 - **English**
 - **Čeština**      | Thanks to [lorduskordus](https://github.com/lorduskordus)
 - **Deutsch**      | Thanks to [Gerti1972](https://github.com/Gerti1972) + [dev-inside (review)](https://github.com/dev-inside) + [StefanSchroeder (review)](https://github.com/StefanSchroeder)
+- **Español**      | Thanks to [GonzaloRiera](https://github.com/GonzaloRiera)
 - **Français**     | Thanks to [freemans32](https://github.com/freemans32)
 - **Italiano**     | Thanks to [YacineBoussoufa](https://github.com/YacineBoussoufa)
+- **日本語**        | Thanks to theluckystrike
 - **Norsk Bokmål** | Thanks to [dexblasnoot](https://github.com/dexblasnoot)
 - **Polski**       | Thanks to [aquilapl](https://github.com/aquilapl)
+- **Português (Brasil)** | Thanks to [sasnascimento](https://github.com/sasnascimento)
+- **Türkçe**       | Thanks to [omertahaoztop](https://github.com/omertahaoztop)
 - **Vietnamese**   | Thanks to [0jar](https://github.com/0jar)
 - **中文（香港)**
 - **中文 (台湾)**
@@ -37,34 +41,28 @@ Other languages will be added in future releases.
 
 ### Theme
 
-Choose your visual theme:
+Choose your visual theme. **System** entries follow your operating system's light/dark preference with a matching pair:
 
-- **System** - Follows your operating system's light/dark preference
-- **Light** - Always use default light theme (Purple accent)
-- **Light (Blue)** - Always use light theme with blue accent
-- **Light (Orange)** - Always use light theme with orange accent
+- **System** - Light / Dark
+- **System (Balanced)** - Light (Balanced) / Dark (Balanced)
+- **System (Adwaita)**, **System (Breeze)**, **System (Solarized)**, **System (Yaru)** - The light / dark pair of that family
+- **System (Custom)** - Pick any light theme and any dark theme yourself, built-in or custom
+
+Light themes:
+
+- **Light** - Default light theme (Purple accent)
+- **Light (Blue)** / **Light (Orange)** - Light theme with blue or orange accent
 - **Light (Balanced)** - A less bright light mode with gray accent
-- **Adwaita (Light)** - Adwaita light theme colors
-- **Breeze (Light)** - Breeze light theme colors
-- **Catppuccin (Latte)** - Catppuccin Latte theme colors
-- **Github (Light)** - Github light theme colors
-- **Nord (Light)** - Nord light theme colors
-- **Pop! (Light)** - Pop!/Cosmic light theme colors
-- **VS Code (Light)** - VS Code light theme colors
-- **Yaru (Light)** - Yaru light theme colors
-- **Dark** - Always use default dark theme (Purple accent)
-- **Dark (Gray)** - Always use Gray on gray dark theme
+- **Adwaita (Light)**, **Breeze (Light)**, **Catppuccin Latte**, **GitHub (Light)**, **Nord (Light)**, **Pop! (Light)**, **Solarized (Light)**, **VS Code (Light)**, **Yaru (Light)**
+
+Dark themes:
+
+- **Dark** - Default dark theme (Purple accent)
+- **Dark (Gray)** - Gray on gray
 - **Dark (Balanced)** - A slightly lighter dark mode with gray accent
-- **Adwaita (Dark)** - Adwaita dark theme colors
-- **Breeze (Dark)** - Breeze dark theme colors
-- **Catppuccin (Frappe)** - Catppuccin Frappe theme colors
-- **Catppuccin (Macchiato)** - Catppuccin Macchiato theme colors
-- **Catppuccin (Mocha)** - Catppuccin Mocha theme colors
-- **Github (Dark)** - Github dark theme colors
-- **Nord (Dark)** - Nord dark theme colors
-- **Pop! (Dark)** - Pop!/Cosmic dark theme colors
-- **VS Code (Dark)** - VS Code dark theme colors
-- **Yaru (Dark)** - Yaru dark theme colors
+- **Adwaita (Dark)**, **Breeze (Dark)**, **Catppuccin Frappé**, **Catppuccin Macchiato**, **Catppuccin Mocha**, **Dracula**, **GitHub (Dark)**, **GitHub (Soft Dark)**, **Nord (Dark)**, **Pop! (Dark)**, **Solarized (Dark)**, **Tokyo Night**, **VS Code (Dark)**, **Yaru (Dark)**
+
+Your own theme files show up in the same list. See [Custom Themes & Integration](/docs/features/custom-themes).
 
 ### Dark mail content
 
@@ -194,10 +192,16 @@ This is the configuration for the spellcheck functionality. Currently, spellchec
 - English (UK)
 - Čeština
 - Deutsch
+- Español
 - Français
 - Italiano
-- Norsk Bokmål
 - Nederlands
+- Norsk Bokmål
+- Polski
+- Português (Brasil)
+- Türkçe
+
+Chinese, Japanese and Vietnamese have no dictionary.
 
 #### Added words
 
