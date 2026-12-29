@@ -83,6 +83,12 @@ Special thanks to translation contributors for making Aerion more accessible.
 
 Check out who they are at the Github [repo](https://github.com/hkdb/aerion) README.md under the **Translation Contributors** section.
 
+#### Security Contributors
+
+Special thanks to the contributors who reported security issues and helped verify the fixes, making Aerion safer for everyone.
+
+Check out who they are at the Github [repo](https://github.com/hkdb/aerion) README.md under the **Security Contributors** section.
+
 ## Get Started
 
 Ready to try Aerion? Head to the [Installation Guide](/docs/getting-started/installation) to download and install it on your system.
