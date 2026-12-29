@@ -115,6 +115,48 @@ As of v0.3.0, Aerion is shipped with a calendar extension disabled by default. U
 
 Aerion by default only syncs and read contacts for auto-completion. However, it's shipped with a disabled by default contacts management extension which can be enabled by users to fully manage their contacts.
 
+### How do I search all of my accounts at once?
+
+Open the command launcher with `Ctrl+Shift+P` and type. Local results come from every folder of every account, and `Ctrl+Enter` runs the same search on your mail servers. See [Command Launcher → Search](/docs/features/command-launcher#search).
+
+## Customization
+
+### How do I jump to another account or folder without the mouse?
+
+`Ctrl+Shift+P` opens the command launcher. Type the account or folder name and press `Enter`. See [Command Launcher](/docs/features/command-launcher).
+
+### Can I change the keyboard shortcuts?
+
+Yes. Aerion writes a commented `keybindings.toml` to its config folder on first run. Uncomment a line and change it, then restart. See [Customizing Shortcuts](/docs/features/keyboard-shortcuts#customizing-shortcuts).
+
+### A shortcut conflicts with my window manager. Can I turn it off?
+
+Yes. Set the action to `""` in `keybindings.toml`, or give it a different chord. See [Customizing Shortcuts](/docs/features/keyboard-shortcuts#customizing-shortcuts).
+
+### Can I make my own theme?
+
+Yes. Drop a `.css` file with your colors into Aerion's themes folder and it appears in **Settings → General → Theme**. Edits apply live. See [Custom Themes & Integration](/docs/features/custom-themes).
+
+### Can Aerion match my GTK or KDE theme?
+
+Yes. Copy your theme's `gtk.css` or a KDE `.colors` file into the themes folder and Aerion converts it. See [Desktop Integration](/docs/features/custom-themes#desktop-integration).
+
+### Can Aerion follow my wallpaper colors?
+
+Yes, with matugen or DankMaterialShell. Aerion ships a template that writes a theme file whenever the wallpaper theme is rebuilt. See [Wallpaper-based theming](/docs/features/custom-themes#wallpaper-based-theming-dankmaterialshell-matugen).
+
+### Can I use one theme for light mode and another for dark mode?
+
+Yes. Pick **System (Custom)** in **Settings → General → Theme** and choose a light and a dark theme, built-in or custom. See [Theme](/docs/features/settings#theme).
+
+### Which languages does Aerion come in?
+
+15 at the moment, including English, Chinese, Spanish, Japanese and Portuguese. The list with translator credits is under [Language](/docs/features/settings#language). Spell-check dictionaries are listed under [Spellcheck](/docs/features/settings#spellcheck).
+
+### How do I add a translation?
+
+See [LANGUAGE.md](https://github.com/hkdb/aerion/blob/main/docs/LANGUAGE.md) in the repository. Translation issues are tracked on GitHub.
+
 ## Technical
 
 ### What platforms does Aerion support?
