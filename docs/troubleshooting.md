@@ -47,7 +47,7 @@ If emails you expect to see aren't showing up:
 
 ### Slow initial sync
 
-First-time sync of large mailboxes can take several minutes. The sync progress is shown in the status bar. Let it complete before expecting all messages.
+First-time sync of large mailboxes can take time. The sync progress is shown in the status bar. Let it complete before expecting all messages.
 
 ### Sync appears stuck
 
@@ -101,7 +101,7 @@ Your organization's administrator has restricted third-party applications. Conta
 
 ## Linux-Specific Issues
 
-### App won't start
+### App won't start or opens with a blank white window
 
 Ensure WebKit2GTK is installed:
 

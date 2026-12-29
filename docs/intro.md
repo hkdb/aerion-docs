@@ -52,8 +52,8 @@ While Linux is a first-class citizen, Aerion also runs on:
 - WYSIWYG signature editor
 - Basic tracking element removal
 - Full-text search
-- Comprehensive keyboard shortcuts
-- Light and dark themes
+- Comprehensive keyboard shortcuts (customizable)
+- Light and dark themes (presets & custom)
 - S/MIME and PGP support
 - 1st party extension system:
     - Contacts - ALPHA
