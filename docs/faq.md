@@ -197,13 +197,15 @@ Aerion is lightweight and runs on most modern systems:
 
 Report bugs on [GitHub Issues](https://github.com/hkdb/aerion/issues).
 
+Before submitting a new issue, check the issue list and make sure that it's not already reported. If it is, participate in the existing issue instead.
+
 ### How can I contribute?
 
 Aerion welcomes contributions! Check the [GitHub repository](https://github.com/hkdb/aerion) for:
 
 - Bug reports and feature requests
 - Pull requests for translations are now open - Read [LANGUAGE.md](https://github.com/hkdb/aerion/blob/main/docs/LANGUAGE.md) thoroughly. 
-- General Pull Request will be accepted soon - Keep an eye on [CONTRIBUTING.md](https://github.com/hkdb/aerion/blob/main/CONTRIBUTING.md)
+- General Pull Requests are currently not accepted - Keep an eye on [CONTRIBUTING.md](https://github.com/hkdb/aerion/blob/main/CONTRIBUTING.md)
 
 ### Is there commercial support?
 
