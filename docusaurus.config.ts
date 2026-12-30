@@ -60,6 +60,11 @@ const config: Config = {
           label: 'Docs',
         },
         {
+          to: '/videos',
+          label: 'Visual Tour',
+          position: 'left',
+        },
+        {
           href: 'https://github.com/hkdb/aerion',
           label: 'GitHub',
           position: 'right',

@@ -20,6 +20,11 @@ function CallToAction() {
           </Link>
           <Link
             className={clsx('button button--outline button--lg', styles.downloadButton)}
+            to="/videos">
+            Visual Tour
+          </Link>
+          <Link
+            className={clsx('button button--outline button--lg', styles.downloadButton)}
             href="https://aerion.3df.io/docs/getting-started/installation/">
             Download
           </Link>

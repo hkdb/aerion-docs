@@ -4,6 +4,9 @@
 # Production
 /build
 
+# Videos are hosted on R2, never committed
+/static/video
+
 # Generated files
 .docusaurus
 .cache-loader

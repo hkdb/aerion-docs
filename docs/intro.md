@@ -59,6 +59,12 @@ While Linux is a first-class citizen, Aerion also runs on:
     - Contacts - ALPHA
     - Calendar - ALPHA
 
+## See It in Action
+
+Prefer watching to reading? There are four short videos (about 30 seconds each) covering the command launcher, keyboard-driven triage, focus mode and theming.
+
+[Take the visual tour →](/videos)
+
 ## Open Source
 
 Aerion is licensed under Apache 2.0. You can view the source code, report issues, and contribute at [github.com/hkdb/aerion](https://github.com/hkdb/aerion).
